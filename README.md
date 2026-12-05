@@ -5,4 +5,9 @@ I do stuff on the internet! Most of the stuff on my account is an archive for my
 #### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#157](https://github.com/hackclub/battletown/pull/157) in [hackclub/battletown](https://github.com/hackclub/battletown)
+2. 💪 Opened PR [#157](https://github.com/hackclub/battletown/pull/157) in [hackclub/battletown](https://github.com/hackclub/battletown)
+3. 🎉 Merged PR [#144](https://github.com/hackclub/battletown/pull/144) in [hackclub/battletown](https://github.com/hackclub/battletown)
+4. 🎉 Merged PR [#141](https://github.com/hackclub/battletown/pull/141) in [hackclub/battletown](https://github.com/hackclub/battletown)
+5. 🎉 Merged PR [#145](https://github.com/hackclub/battletown/pull/145) in [hackclub/battletown](https://github.com/hackclub/battletown)
 <!--END_SECTION:activity-->
